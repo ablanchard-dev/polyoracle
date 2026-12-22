@@ -18,6 +18,26 @@ Polyoracle studies public Polymarket activity. It ranks wallets on resolved mark
 is the engineering and the refusal to trust an edge before it is measured, not a
 profit claim.
 
+<details>
+<summary><strong>What a wallet ranking means</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Resolved markets] --> B[Rank wallets]
+B --> C[Separate validation sample]
+C --> D[Risk filters]
+D --> E[Paper fill or rejection]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class E core
+```
+
+Imagine two wallets with the same win rate. One consistently pays much more for each outcome. The ranking alone cannot tell you which generated the better return. The [limitations](#known-limitations) explain why.
+
+**Suggested next check**  
+Compare entry prices on the held-out sample. The original discovery database is local, so a fresh clone cannot reproduce the historical ranking by itself.
+
+</details>
+
 ## What it does
 
 ```text
@@ -100,3 +120,9 @@ endpoints) is in [docs/HISTORY.md](docs/HISTORY.md).
 ## License
 
 MIT
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [HyperDex](https://github.com/ablanchard-dev/hyperdex#readme) &nbsp; · &nbsp; [Edge Factory](https://github.com/ablanchard-dev/edge-factory#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)
