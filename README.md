@@ -1,13 +1,18 @@
-# Polyoracle
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/polyoracle-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/polyoracle.gif" alt="Polyoracle · A stylized network of wallets on a rotating globe" width="100%">
+</picture>
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-frontend-000000?logo=nextdotjs&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Python · FastAPI · Next.js &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/polyoracle.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/polyoracle.jpg)</sub>
 
-Research bot for Polymarket prediction markets: it looks for wallets that win
-consistently, checks whether that record holds out of sample, and paper-trades the
-rare signals that survive a copyable-edge filter.
+[Safety](#safety) &nbsp; · &nbsp; [Run](#run) &nbsp; · &nbsp; [Known limitations](#known-limitations)
+
+![Python](https://img.shields.io/badge/Python-3.11-35353E?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-35353E?logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-frontend-35353E?logo=nextdotjs&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-35353E)
+
+Polyoracle studies public Polymarket activity. It ranks wallets on resolved markets, checks them on a separate sample and paper-trades signals that pass the filters.
 
 **Status: research / paper only.** Live trading is locked. The point of the project
 is the engineering and the refusal to trust an edge before it is measured, not a
